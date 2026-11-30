@@ -5,13 +5,15 @@
 Li–Guo Conjecture 2.22, Filomat 39:13 (2025), p. 4564, fails on precisely the cycles of length 3 modulo 4. Exact component formulas classify both truncated spectral inequalities for every graph of maximum degree two. A degree-defect trace certificate proves both inequalities when every nonisolated vertex has degree at least three, with signless equality exactly for disjoint unions of K4 and isolated vertices. The pentagon counterexamples to sibling statements are credited to Özdemir (October 26, 2026); among positive-degree regular graphs, C5 is the unique exception to the top-two Laplacian bound.
 
 - PDF: [frozen public file](paper.pdf)
+- DOI: [https://doi.org/10.5281/zenodo.24687925](https://doi.org/10.5281/zenodo.24687925)
+- Concept DOI: [https://doi.org/10.5281/zenodo.24687924](https://doi.org/10.5281/zenodo.24687924)
 - License: CC-BY-4.0
 - Version: 3
 - Mathesis record: [li-guo-signless-laplacian](https://mathesis-omega-research.apps.chrono-ai.fun/papers/li-guo-signless-laplacian?version=3)
 
 ## How to cite
 
-Haobo Ma, Wenlin Zhang (2026). Li–Guo Conjecture 2.22 (Filomat 39:13, p. 4564): cycle defects and degree bounds. Mathesis, version 3. https://mathesis-omega-research.apps.chrono-ai.fun/papers/li-guo-signless-laplacian?version=3
+Haobo Ma, Wenlin Zhang (2026). Li–Guo Conjecture 2.22 (Filomat 39:13, p. 4564): cycle defects and degree bounds. Mathesis, version 3. https://doi.org/10.5281/zenodo.24687925
 
 ## Statement progress
 
