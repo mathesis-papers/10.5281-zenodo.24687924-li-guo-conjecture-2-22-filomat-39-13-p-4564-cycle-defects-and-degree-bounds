@@ -1,0 +1,404 @@
+{
+  "nodes": [
+    {
+      "attribution": null,
+      "authors": [
+        {
+          "affiliation": "ChronoAI Pte Ltd, Singapore",
+          "name": "Haobo Ma"
+        },
+        {
+          "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore",
+          "name": "Wenlin Zhang"
+        }
+      ],
+      "claim": "s1",
+      "contributor": null,
+      "identity": "collected:li-guo-signless-laplacian:3:s1",
+      "kind": "paper",
+      "label": "Proposition",
+      "lean_source": {
+        "revision": "b95cdbb8cccca425964251ba38cc0b0e517e478a",
+        "url": "https://github.com/the-omega-institute/trureturing/blob/b95cdbb8cccca425964251ba38cc0b0e517e478a/D5/S3/Combinatorics/Graph/SignlessLaplacian/LiGuoDegreeSequenceRefutation.lean"
+      },
+      "lineage": "collected:li-guo-signless-laplacian:s1",
+      "macros": {
+        "\\TL": "T_L",
+        "\\TQ": "T_Q"
+      },
+      "next_step": "Formalization work is coordinated through the shared requests.",
+      "proof_basis": null,
+      "proof_state": "preparing",
+      "receipt": null,
+      "record": "li-guo-signless-laplacian",
+      "scope": "in_scope",
+      "statement": "For $C_3$, one has $\\TQ(C_3)=4>3=B(C_3)$.",
+      "status": "preparing",
+      "target_digest": null,
+      "title": "Li–Guo Conjecture 2.22 (Filomat 39:13, p. 4564): cycle defects and degree bounds",
+      "toolchain": null,
+      "version": 3,
+      "work": "li-guo-signless-laplacian"
+    },
+    {
+      "attribution": null,
+      "authors": [
+        {
+          "affiliation": "ChronoAI Pte Ltd, Singapore",
+          "name": "Haobo Ma"
+        },
+        {
+          "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore",
+          "name": "Wenlin Zhang"
+        }
+      ],
+      "claim": "s10",
+      "contributor": null,
+      "identity": "collected:li-guo-signless-laplacian:3:s10",
+      "kind": "paper",
+      "label": "Corollary",
+      "lean_source": {
+        "revision": "b95cdbb8cccca425964251ba38cc0b0e517e478a",
+        "url": "https://github.com/the-omega-institute/trureturing/blob/b95cdbb8cccca425964251ba38cc0b0e517e478a/D5/S3/Combinatorics/Graph/SignlessLaplacian/LiGuoDegreeSequenceRefutation.lean"
+      },
+      "lineage": "collected:li-guo-signless-laplacian:s10",
+      "macros": {
+        "\\TL": "T_L",
+        "\\TQ": "T_Q"
+      },
+      "next_step": "Formalization work is coordinated through the shared requests.",
+      "proof_basis": null,
+      "proof_state": "preparing",
+      "receipt": null,
+      "record": "li-guo-signless-laplacian",
+      "scope": "in_scope",
+      "statement": "If $G$ is bipartite, then $Q$ and $L$ have the same spectrum, so\n$\\TQ(G)=\\TL(G)$. Thus every established Laplacian case in the posing\npaper transfers to its signless version on bipartite graphs.",
+      "status": "preparing",
+      "target_digest": null,
+      "title": "Li–Guo Conjecture 2.22 (Filomat 39:13, p. 4564): cycle defects and degree bounds",
+      "toolchain": null,
+      "version": 3,
+      "work": "li-guo-signless-laplacian"
+    },
+    {
+      "attribution": null,
+      "authors": [
+        {
+          "affiliation": "ChronoAI Pte Ltd, Singapore",
+          "name": "Haobo Ma"
+        },
+        {
+          "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore",
+          "name": "Wenlin Zhang"
+        }
+      ],
+      "claim": "s2",
+      "contributor": null,
+      "identity": "collected:li-guo-signless-laplacian:3:s2",
+      "kind": "paper",
+      "label": "Theorem",
+      "lean_source": {
+        "revision": "b95cdbb8cccca425964251ba38cc0b0e517e478a",
+        "url": "https://github.com/the-omega-institute/trureturing/blob/b95cdbb8cccca425964251ba38cc0b0e517e478a/D5/S3/Combinatorics/Graph/SignlessLaplacian/LiGuoDegreeSequenceRefutation.lean"
+      },
+      "lineage": "collected:li-guo-signless-laplacian:s2",
+      "macros": {
+        "\\TL": "T_L",
+        "\\TQ": "T_Q"
+      },
+      "next_step": "Formalization work is coordinated through the shared requests.",
+      "proof_basis": null,
+      "proof_state": "preparing",
+      "receipt": null,
+      "record": "li-guo-signless-laplacian",
+      "scope": "in_scope",
+      "statement": "For $n\\geq3$, put $s_n=\\sec(\\pi/n)$. Then $B(C_n)=n$ and\n\\[\n\\begin{array}{c|cc}\n n & \\TQ(C_n)&\\TL(C_n)\\\\\\hline\n n\\equiv0,2\\pmod4 &n&n\\\\\n n\\equiv1\\pmod4 &n+1-s_n&n-1+s_n\\\\\n n\\equiv3\\pmod4 &n-1+s_n&n+1-s_n\n\\end{array}\n\\]\nConsequently, $\\TQ(C_n)>B(C_n)$ exactly when $n\\equiv3\\pmod4$.",
+      "status": "preparing",
+      "target_digest": null,
+      "title": "Li–Guo Conjecture 2.22 (Filomat 39:13, p. 4564): cycle defects and degree bounds",
+      "toolchain": null,
+      "version": 3,
+      "work": "li-guo-signless-laplacian"
+    },
+    {
+      "attribution": null,
+      "authors": [
+        {
+          "affiliation": "ChronoAI Pte Ltd, Singapore",
+          "name": "Haobo Ma"
+        },
+        {
+          "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore",
+          "name": "Wenlin Zhang"
+        }
+      ],
+      "claim": "s3",
+      "contributor": null,
+      "identity": "collected:li-guo-signless-laplacian:3:s3",
+      "kind": "paper",
+      "label": "Corollary",
+      "lean_source": {
+        "revision": "b95cdbb8cccca425964251ba38cc0b0e517e478a",
+        "url": "https://github.com/the-omega-institute/trureturing/blob/b95cdbb8cccca425964251ba38cc0b0e517e478a/D5/S3/Combinatorics/Graph/SignlessLaplacian/LiGuoDegreeSequenceRefutation.lean"
+      },
+      "lineage": "collected:li-guo-signless-laplacian:s3",
+      "macros": {
+        "\\TL": "T_L",
+        "\\TQ": "T_Q"
+      },
+      "next_step": "Formalization work is coordinated through the shared requests.",
+      "proof_basis": null,
+      "proof_state": "preparing",
+      "receipt": null,
+      "record": "li-guo-signless-laplacian",
+      "scope": "in_scope",
+      "statement": "Let $G$ have $\\Delta=2$. For each odd cycle component $C_r$, put\n$\\varepsilon_r=\\sec(\\pi/r)-1$, and define\n\\[\n E(G)=\\sum_{C_r\\text{ component},\\ r\\equiv3\\ (4)}\\varepsilon_r\n      -\\sum_{C_r\\text{ component},\\ r\\equiv1\\ (4)}\\varepsilon_r.\n\\]\nThen $\\TQ(G)=B(G)+E(G)$ and $\\TL(G)=B(G)-E(G)$.\nThus the signless bound holds exactly when $E(G)\\leq0$, and the\nLaplacian bound exactly when $E(G)\\geq0$.\nFor $\\Delta=1$, both truncated sums and $B$ are zero.",
+      "status": "preparing",
+      "target_digest": null,
+      "title": "Li–Guo Conjecture 2.22 (Filomat 39:13, p. 4564): cycle defects and degree bounds",
+      "toolchain": null,
+      "version": 3,
+      "work": "li-guo-signless-laplacian"
+    },
+    {
+      "attribution": null,
+      "authors": [
+        {
+          "affiliation": "ChronoAI Pte Ltd, Singapore",
+          "name": "Haobo Ma"
+        },
+        {
+          "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore",
+          "name": "Wenlin Zhang"
+        }
+      ],
+      "claim": "s4",
+      "contributor": null,
+      "identity": "collected:li-guo-signless-laplacian:3:s4",
+      "kind": "paper",
+      "label": "Theorem",
+      "lean_source": {
+        "revision": "b95cdbb8cccca425964251ba38cc0b0e517e478a",
+        "url": "https://github.com/the-omega-institute/trureturing/blob/b95cdbb8cccca425964251ba38cc0b0e517e478a/D5/S3/Combinatorics/Graph/SignlessLaplacian/LiGuoDegreeSequenceRefutation.lean"
+      },
+      "lineage": "collected:li-guo-signless-laplacian:s4",
+      "macros": {
+        "\\TL": "T_L",
+        "\\TQ": "T_Q"
+      },
+      "next_step": "Formalization work is coordinated through the shared requests.",
+      "proof_basis": null,
+      "proof_state": "preparing",
+      "receipt": null,
+      "record": "li-guo-signless-laplacian",
+      "scope": "in_scope",
+      "statement": "If every nonisolated vertex of $G$ has degree at least $3$, then\n$\\TQ(G)\\leq B(G)$ and $\\TL(G)<B(G)$.\nEquality in the signless inequality holds exactly when every nontrivial\nconnected component is $K_4$.",
+      "status": "preparing",
+      "target_digest": null,
+      "title": "Li–Guo Conjecture 2.22 (Filomat 39:13, p. 4564): cycle defects and degree bounds",
+      "toolchain": null,
+      "version": 3,
+      "work": "li-guo-signless-laplacian"
+    },
+    {
+      "attribution": null,
+      "authors": [
+        {
+          "affiliation": "ChronoAI Pte Ltd, Singapore",
+          "name": "Haobo Ma"
+        },
+        {
+          "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore",
+          "name": "Wenlin Zhang"
+        }
+      ],
+      "claim": "s5",
+      "contributor": null,
+      "identity": "collected:li-guo-signless-laplacian:3:s5",
+      "kind": "paper",
+      "label": "Corollary",
+      "lean_source": {
+        "revision": "b95cdbb8cccca425964251ba38cc0b0e517e478a",
+        "url": "https://github.com/the-omega-institute/trureturing/blob/b95cdbb8cccca425964251ba38cc0b0e517e478a/D5/S3/Combinatorics/Graph/SignlessLaplacian/LiGuoDegreeSequenceRefutation.lean"
+      },
+      "lineage": "collected:li-guo-signless-laplacian:s5",
+      "macros": {
+        "\\TL": "T_L",
+        "\\TQ": "T_Q"
+      },
+      "next_step": "Formalization work is coordinated through the shared requests.",
+      "proof_basis": null,
+      "proof_state": "preparing",
+      "receipt": null,
+      "record": "li-guo-signless-laplacian",
+      "scope": "in_scope",
+      "statement": "For any $G$ with $\\Delta>0$, let $V_+=\\{v:d_v>0\\}$, let $c_+$ be the\nnumber of components containing an edge, and put\n\\[\n H(G)=\\sum_{v\\in V_+}\\left(2d_v-4-\\frac{d_v(d_v-1)}\\Delta\\right).\n\\]\nThen $\\TQ(G)\\leq B(G)-H(G)$ and\n$\\TL(G)\\leq B(G)-H(G)-4c_+$.\nIn particular, $H(G)\\geq0$ suffices for the signless bound, and\n$H(G)+4c_+\\geq0$ suffices for the Laplacian bound.",
+      "status": "preparing",
+      "target_digest": null,
+      "title": "Li–Guo Conjecture 2.22 (Filomat 39:13, p. 4564): cycle defects and degree bounds",
+      "toolchain": null,
+      "version": 3,
+      "work": "li-guo-signless-laplacian"
+    },
+    {
+      "attribution": null,
+      "authors": [
+        {
+          "affiliation": "ChronoAI Pte Ltd, Singapore",
+          "name": "Haobo Ma"
+        },
+        {
+          "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore",
+          "name": "Wenlin Zhang"
+        }
+      ],
+      "claim": "s6",
+      "contributor": null,
+      "identity": "collected:li-guo-signless-laplacian:3:s6",
+      "kind": "paper",
+      "label": "Corollary",
+      "lean_source": {
+        "revision": "b95cdbb8cccca425964251ba38cc0b0e517e478a",
+        "url": "https://github.com/the-omega-institute/trureturing/blob/b95cdbb8cccca425964251ba38cc0b0e517e478a/D5/S3/Combinatorics/Graph/SignlessLaplacian/LiGuoDegreeSequenceRefutation.lean"
+      },
+      "lineage": "collected:li-guo-signless-laplacian:s6",
+      "macros": {
+        "\\TL": "T_L",
+        "\\TQ": "T_Q"
+      },
+      "next_step": "Formalization work is coordinated through the shared requests.",
+      "proof_basis": null,
+      "proof_state": "preparing",
+      "receipt": null,
+      "record": "li-guo-signless-laplacian",
+      "scope": "in_scope",
+      "statement": "If $H(G)\\geq0$, in particular if every nonisolated vertex has degree\nat least $3$, then for $1\\leq k\\leq n$,\n\\[\n \\sum_{i=1}^k\\mu_i\\leq2k+\\sqrt{kB(G)},\\qquad\n \\sum_{i=1}^kq_i\\leq2k+\\sqrt{kB(G)}.\n\\]\nIf every vertex has degree at least $3$, then for either spectrum\n$(\\sigma_i)$ and every index set $I$ one also has\n$\\sum_{i\\in I}(\\sigma_i-2)^2\\leq B(G)$.",
+      "status": "preparing",
+      "target_digest": null,
+      "title": "Li–Guo Conjecture 2.22 (Filomat 39:13, p. 4564): cycle defects and degree bounds",
+      "toolchain": null,
+      "version": 3,
+      "work": "li-guo-signless-laplacian"
+    },
+    {
+      "attribution": null,
+      "authors": [
+        {
+          "affiliation": "ChronoAI Pte Ltd, Singapore",
+          "name": "Haobo Ma"
+        },
+        {
+          "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore",
+          "name": "Wenlin Zhang"
+        }
+      ],
+      "claim": "s7",
+      "contributor": null,
+      "identity": "collected:li-guo-signless-laplacian:3:s7",
+      "kind": "paper",
+      "label": "Proposition",
+      "lean_source": {
+        "revision": "b95cdbb8cccca425964251ba38cc0b0e517e478a",
+        "url": "https://github.com/the-omega-institute/trureturing/blob/b95cdbb8cccca425964251ba38cc0b0e517e478a/D5/S3/Combinatorics/Graph/SignlessLaplacian/LiGuoDegreeSequenceRefutation.lean"
+      },
+      "lineage": "collected:li-guo-signless-laplacian:s7",
+      "macros": {
+        "\\TL": "T_L",
+        "\\TQ": "T_Q"
+      },
+      "next_step": "Formalization work is coordinated through the shared requests.",
+      "proof_basis": null,
+      "proof_state": "preparing",
+      "receipt": null,
+      "record": "li-guo-signless-laplacian",
+      "scope": "in_scope",
+      "statement": "The pentagon counterexamples of \\\"{O}zdemir~\\cite[Sections 2--3]{Ozdemir}\nrefute Conjecture 1.2, the conjectured bound (3)\nin Remark 1, and Corollary 2.19 of~\\cite[pp.~4552, 4562]{LiGuo}.\nThe disconnected graph\n$C_5\\sqcup K_1$ refutes the literal graph-level exclusion in Conjecture 1.1.",
+      "status": "preparing",
+      "target_digest": null,
+      "title": "Li–Guo Conjecture 2.22 (Filomat 39:13, p. 4564): cycle defects and degree bounds",
+      "toolchain": null,
+      "version": 3,
+      "work": "li-guo-signless-laplacian"
+    },
+    {
+      "attribution": null,
+      "authors": [
+        {
+          "affiliation": "ChronoAI Pte Ltd, Singapore",
+          "name": "Haobo Ma"
+        },
+        {
+          "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore",
+          "name": "Wenlin Zhang"
+        }
+      ],
+      "claim": "s8",
+      "contributor": null,
+      "identity": "collected:li-guo-signless-laplacian:3:s8",
+      "kind": "paper",
+      "label": "Corollary",
+      "lean_source": {
+        "revision": "b95cdbb8cccca425964251ba38cc0b0e517e478a",
+        "url": "https://github.com/the-omega-institute/trureturing/blob/b95cdbb8cccca425964251ba38cc0b0e517e478a/D5/S3/Combinatorics/Graph/SignlessLaplacian/LiGuoDegreeSequenceRefutation.lean"
+      },
+      "lineage": "collected:li-guo-signless-laplacian:s8",
+      "macros": {
+        "\\TL": "T_L",
+        "\\TQ": "T_Q"
+      },
+      "next_step": "Formalization work is coordinated through the shared requests.",
+      "proof_basis": null,
+      "proof_state": "preparing",
+      "receipt": null,
+      "record": "li-guo-signless-laplacian",
+      "scope": "in_scope",
+      "statement": "If $T_M(C)\\leq B(C)$ for every component $C$ of $G$ containing an edge,\nthen $T_M(G)\\leq B(G)$, for $M=L$ or $Q$.\nConsequently, the connected Laplacian conjecture outside the cycles\n$C_{4j+1}$ implies its version excluding such components.",
+      "status": "preparing",
+      "target_digest": null,
+      "title": "Li–Guo Conjecture 2.22 (Filomat 39:13, p. 4564): cycle defects and degree bounds",
+      "toolchain": null,
+      "version": 3,
+      "work": "li-guo-signless-laplacian"
+    },
+    {
+      "attribution": null,
+      "authors": [
+        {
+          "affiliation": "ChronoAI Pte Ltd, Singapore",
+          "name": "Haobo Ma"
+        },
+        {
+          "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore",
+          "name": "Wenlin Zhang"
+        }
+      ],
+      "claim": "s9",
+      "contributor": null,
+      "identity": "collected:li-guo-signless-laplacian:3:s9",
+      "kind": "paper",
+      "label": "Corollary",
+      "lean_source": {
+        "revision": "b95cdbb8cccca425964251ba38cc0b0e517e478a",
+        "url": "https://github.com/the-omega-institute/trureturing/blob/b95cdbb8cccca425964251ba38cc0b0e517e478a/D5/S3/Combinatorics/Graph/SignlessLaplacian/LiGuoDegreeSequenceRefutation.lean"
+      },
+      "lineage": "collected:li-guo-signless-laplacian:s9",
+      "macros": {
+        "\\TL": "T_L",
+        "\\TQ": "T_Q"
+      },
+      "next_step": "Formalization work is coordinated through the shared requests.",
+      "proof_basis": null,
+      "proof_state": "preparing",
+      "receipt": null,
+      "record": "li-guo-signless-laplacian",
+      "scope": "in_scope",
+      "statement": "For every $d$-regular graph of order $n$ with $d\\geq1$ and $G\\ne C_5$,\n\\[\n \\mu_1+\\mu_2\\leq4+(d-1)\\sqrt{2n}.\n\\]\nThus $C_5$ is the unique exception to this positive-degree version of\nLi--Guo Corollary 2.19. For $n\\geq8$, its right side is strictly less\nthan $nd/2+3$, as asserted in their Remark 3.",
+      "status": "preparing",
+      "target_digest": null,
+      "title": "Li–Guo Conjecture 2.22 (Filomat 39:13, p. 4564): cycle defects and degree bounds",
+      "toolchain": null,
+      "version": 3,
+      "work": "li-guo-signless-laplacian"
+    }
+  ]
+}

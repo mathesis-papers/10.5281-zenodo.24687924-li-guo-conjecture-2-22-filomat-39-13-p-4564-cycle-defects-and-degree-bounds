@@ -1,0 +1,388 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[margin=25mm]{geometry}
+\usepackage{amsmath,amssymb,amsthm,booktabs,array}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern}
+\usepackage[colorlinks=true,linkcolor=blue,citecolor=blue,urlcolor=blue,breaklinks=true]{hyperref}
+\newtheorem{theorem}{Theorem}
+\newtheorem{proposition}[theorem]{Proposition}
+\newtheorem{corollary}[theorem]{Corollary}
+\newcommand{\TQ}{T_Q}
+\newcommand{\TL}{T_L}
+\title{Li--Guo Conjecture 2.22 (\emph{Filomat} 39:13, p.~4564):\\cycle defects and degree bounds}
+\author{Haobo Ma\\\small ChronoAI Pte Ltd, Singapore
+\and Wenlin Zhang\\\small National University of Singapore\\\small ChronoAI Pte Ltd, Singapore}
+\date{November 3, 2026}
+\begin{document}
+\maketitle
+\begin{abstract}
+Li--Guo Conjecture 2.22, \emph{Filomat} 39:13 (2025), p.~4564,
+is false: the triangle gives a truncated signless Laplacian square sum
+of $4$ against the proposed degree bound $3$.
+Precisely the cycles of length $3$ modulo $4$ violate this bound;
+an exact component formula classifies every graph of maximum degree $2$.
+A degree-defect certificate proves the bound whenever each nonisolated
+vertex has degree at least $3$, with equality exactly for unions of
+$K_4$ and isolated vertices. We credit the pentagon counterexamples to
+sibling Laplacian statements to \"{O}zdemir (October 26, 2026), and prove
+that $C_5$ is the unique positive-degree regular exception to Corollary 2.19.
+\end{abstract}
+\noindent\small\textbf{License.} Creative Commons Attribution 4.0 International
+(CC BY 4.0; \texttt{cc-by-4.0}).\normalsize
+
+\section{The posed inequality and its smallest counterexample}
+Let $G$ be a finite simple undirected graph with adjacency matrix $A$,
+degree matrix $D$, degrees $d_1\geq\cdots\geq d_n$, and maximum degree
+$\Delta=d_1>0$. Write $Q=D+A$ and $L=D-A$, with eigenvalues
+$q_1\geq\cdots\geq q_n$ and $\mu_1\geq\cdots\geq\mu_n$,
+respectively, counting multiplicity. Put
+\begin{align*}
+ \TQ(G)&=\sum_{i=1}^n\max(q_i-2,0)^2,&
+ \TL(G)&=\sum_{i=1}^n\max(\mu_i-2,0)^2,\\
+ B(G)&=\left(1-\frac1\Delta\right)\sum_{v\in V(G)}d_v(d_v-1).
+\end{align*}
+Conjecture 2.22 of Li and Guo~\cite[p.~4564]{LiGuo} asserts
+$\TQ(G)\leq B(G)$. Their summation over $q_i\geq2$ is equivalent
+to the expression above; an eigenvalue equal to $2$ contributes zero.
+The condition $\Delta>0$ makes the printed denominator meaningful.
+The Laplacian cycle exceptions already appear in
+\cite[Theorem 2.14 and Remark 2]{LiGuo}. \"{O}zdemir~\cite[Sections 2--3]{Ozdemir}
+subsequently gave the pentagon counterexamples and repaired the
+component reduction. We give their short proofs below for completeness,
+and extend the cycle and degree comparisons. Standard spectral
+conventions and path spectra are as in~\cite[Sections 1.3--1.4]{BH}.
+
+\begin{proposition}\label{triangle}
+For $C_3$, one has $\TQ(C_3)=4>3=B(C_3)$.
+\end{proposition}
+\begin{proof}
+Every degree is $2$, and $Q(C_3)=I_3+J_3$, where every entry of $J_3$
+is $1$. On the span of $(1,1,1)$ this matrix has eigenvalue $4$;
+on its two-dimensional orthogonal complement it has eigenvalue $1$.
+Thus $\TQ(C_3)=(4-2)^2=4$, whereas
+$B(C_3)=(1-1/2)\cdot3\cdot2\cdot1=3$.
+\end{proof}
+For $n\leq2$, every nonempty graph has maximum degree $1$ and signless
+eigenvalues in $\{0,2\}$, so both sides vanish. Hence $C_3$ has the
+smallest possible order of a counterexample.
+
+\section{Exact cycle values}
+The cycle calculation also distinguishes the signless conjecture from
+the Laplacian cycle exceptions in~\cite[Theorem 2.14 and Remark 2]{LiGuo}.
+\begin{theorem}\label{cycles}
+For $n\geq3$, put $s_n=\sec(\pi/n)$. Then $B(C_n)=n$ and
+\[
+\begin{array}{c|cc}
+ n & \TQ(C_n)&\TL(C_n)\\\hline
+ n\equiv0,2\pmod4 &n&n\\
+ n\equiv1\pmod4 &n+1-s_n&n-1+s_n\\
+ n\equiv3\pmod4 &n-1+s_n&n+1-s_n
+\end{array}
+\]
+Consequently, $\TQ(C_n)>B(C_n)$ exactly when $n\equiv3\pmod4$.
+\end{theorem}
+\begin{proof}
+Let $\zeta=e^{2\pi i/n}$. The vectors $(\zeta^{jv})_{v=0}^{n-1}$,
+for $0\leq j<n$, are eigenvectors of $A(C_n)$ with eigenvalues
+$\zeta^j+\zeta^{-j}=2\cos(2\pi j/n)$; their orthogonality follows
+from the finite geometric sum. Thus the $Q$ and $L$ eigenvalues are
+$2\pm2\cos(2\pi j/n)$.
+The identity $\cos^2x=(1+\cos2x)/2$ gives
+\[
+ 4\sum_{j=0}^{n-1}\cos^2(2\pi j/n)=2n,
+ \qquad \TQ(C_n)+\TL(C_n)=2n.
+\]
+Here $\sum_j e^{4\pi i j/n}=0$ for $n\geq3$.
+For even $n$, pairing $j$ with $j+n/2$ reverses the cosine's sign,
+so the positive and negative parts each contribute $n$.
+
+For odd $n$, let $k=\lfloor n/4\rfloor$.
+The strictly positive cosines occur at the residues $-k,\ldots,k$.
+For $\theta=4\pi/n$, the finite geometric sum yields
+\[
+ \sum_{j=-k}^k\cos(j\theta)
+  =\frac{\sin((2k+1)\theta/2)}{\sin(\theta/2)}.
+\]
+Hence
+\[
+ \TQ(C_n)=2(2k+1)
+       +2\frac{\sin((2k+1)2\pi/n)}{\sin(2\pi/n)}.
+\]
+For $n=4k+1$, the numerator is $-\sin(\pi/n)$ and the first term
+is $n+1$. For $n=4k+3$, they are $\sin(\pi/n)$ and $n-1$.
+Using $\sin(2\pi/n)=2\sin(\pi/n)\cos(\pi/n)$ proves the table.
+Both denominator factors are positive, and $s_n>1$.
+Finally, all $n$ degrees equal $2$, so $B(C_n)=n$.
+\end{proof}
+
+\begin{corollary}[All graphs of maximum degree two]\label{sparse}
+Let $G$ have $\Delta=2$. For each odd cycle component $C_r$, put
+$\varepsilon_r=\sec(\pi/r)-1$, and define
+\[
+ E(G)=\sum_{C_r\text{ component},\ r\equiv3\ (4)}\varepsilon_r
+      -\sum_{C_r\text{ component},\ r\equiv1\ (4)}\varepsilon_r.
+\]
+Then $\TQ(G)=B(G)+E(G)$ and $\TL(G)=B(G)-E(G)$.
+Thus the signless bound holds exactly when $E(G)\leq0$, and the
+Laplacian bound exactly when $E(G)\geq0$.
+For $\Delta=1$, both truncated sums and $B$ are zero.
+\end{corollary}
+\begin{proof}
+Each connected component of a finite graph of maximum degree two is a
+path or a cycle: a component with a degree-one vertex is traversed as a
+path, whereas a component all of whose degrees are two closes as a cycle.
+An isolated vertex contributes zero. For a path $P_r$, $r\geq2$,
+the Laplacian eigenvalues are $2-2\cos(\pi j/r)$, $0\leq j<r$
+\cite[Section 1.4.4]{BH}; its bipartition conjugation gives the same
+signless spectrum. Pairing $j$ with $r-j$ for $1\leq j<r$ gives
+\[
+ \TL(P_r)=2\sum_{j=1}^{r-1}\cos^2(\pi j/r)=r-2.
+\]
+The last equality follows from
+$\sum_{j=1}^{r-1}\cos(2\pi j/r)=-1$ and also holds for $r=2$.
+Its degree contribution to $B(G)$ is $r-2$ since the global factor is
+$1/2$. A cycle's contribution is its order. Spectra of block diagonal
+matrices combine with multiplicity, so Theorem~\ref{cycles} proves the
+formula by addition. When $\Delta=1$, components are $K_1$ or $K_2$,
+whose spectra contain no eigenvalue above $2$.
+\end{proof}
+
+\section{A corrected class with a sharp equality statement}
+The trace identity used below is the elementary symmetric-matrix
+identity of~\cite[Lemma 2.7]{LiGuo}; it also underlies their
+Theorem 2.18. Keeping every shifted square treats the full truncated sum.
+\begin{theorem}\label{mindeg}
+If every nonisolated vertex of $G$ has degree at least $3$, then
+$\TQ(G)\leq B(G)$ and $\TL(G)<B(G)$.
+Equality in the signless inequality holds exactly when every nontrivial
+connected component is $K_4$.
+\end{theorem}
+\begin{proof}
+Isolated vertices affect neither truncated sum nor $B$; remove them.
+For $M=Q$ or $L$, the diagonal entries of $M-2I$ are $d_v-2$,
+and there are $\sum_vd_v$ off-diagonal entries of magnitude $1$.
+The spectral theorem therefore gives
+\[
+ F:=\operatorname{tr}((M-2I)^2)
+   =\sum_v(d_v-2)^2+\sum_vd_v
+   =S-2\sum_vd_v+4n,\qquad S=\sum_vd_v(d_v-1).
+\]
+Discarding the squares belonging to eigenvalues below $2$ shows
+$T_M\leq F$, where $T_M$ denotes the corresponding truncated sum.
+Since $3\leq d_v\leq\Delta$,
+\[
+ \frac{d_v(d_v-1)}\Delta\leq d_v-1\leq2d_v-4.
+\]
+Summing proves $S/\Delta\leq2\sum_vd_v-4n$, or $F\leq B(G)$.
+More precisely, $B(G)-F\geq\sum_vd_v-3n$.
+Thus equality requires every degree to be $3$, and then $F=B(G)$.
+For $L$, the eigenvalue $0$ has a discarded shifted square of $4$,
+which proves the strict inequality.
+
+For a cubic graph, equality for $Q$ is equivalent to $Q-2I=A+I$
+being positive semidefinite. An induced three-vertex path gives the
+principal submatrix
+\[
+ \begin{pmatrix}1&1&0\\1&1&1\\0&1&1\end{pmatrix},
+ \qquad\det=-1,
+\]
+which a positive semidefinite matrix cannot have.
+Every connected noncomplete graph contains an induced three-vertex
+path: take the first three vertices on a shortest path between
+nonadjacent vertices. Each component must therefore be a clique;
+cubicity forces $K_4$. Conversely $Q(K_4)=2I_4+J_4$ has eigenvalues
+$6,2,2,2$, so both sides equal $16$ and equality is additive over
+disjoint unions of $K_4$.
+\end{proof}
+\begin{corollary}[A degree-defect certificate]\label{certificate}
+For any $G$ with $\Delta>0$, let $V_+=\{v:d_v>0\}$, let $c_+$ be the
+number of components containing an edge, and put
+\[
+ H(G)=\sum_{v\in V_+}\left(2d_v-4-\frac{d_v(d_v-1)}\Delta\right).
+\]
+Then $\TQ(G)\leq B(G)-H(G)$ and
+$\TL(G)\leq B(G)-H(G)-4c_+$.
+In particular, $H(G)\geq0$ suffices for the signless bound, and
+$H(G)+4c_+\geq0$ suffices for the Laplacian bound.
+\end{corollary}
+\begin{proof}
+On deleting isolated vertices, the full shifted-square trace in the
+preceding proof is exactly $F=B-H$. Truncation discards nonnegative
+squares; for $L$, each edge-containing component supplies a zero
+eigenvalue and hence a discarded square $4$.
+\end{proof}
+For example, adjoining one pendant vertex to $K_4$ gives degrees
+$4,3,3,3,1$ and $H=1/2$, so both inequalities hold even though
+the graph has a leaf.
+\begin{corollary}\label{sums}
+If $H(G)\geq0$, in particular if every nonisolated vertex has degree
+at least $3$, then for $1\leq k\leq n$,
+\[
+ \sum_{i=1}^k\mu_i\leq2k+\sqrt{kB(G)},\qquad
+ \sum_{i=1}^kq_i\leq2k+\sqrt{kB(G)}.
+\]
+If every vertex has degree at least $3$, then for either spectrum
+$(\sigma_i)$ and every index set $I$ one also has
+$\sum_{i\in I}(\sigma_i-2)^2\leq B(G)$.
+\end{corollary}
+\begin{proof}
+For either ordered spectrum $(\sigma_i)$,
+$\sum_{i=1}^k(\sigma_i-2)\leq\sum_{i=1}^k\max(\sigma_i-2,0)
+\leq\sqrt{kT_M(G)}\leq\sqrt{kB(G)}$, by Cauchy--Schwarz.
+For the last assertion, every subset of the shifted squares is bounded
+by their full trace $F\leq B(G)$ from Theorem~\ref{mindeg}.
+\end{proof}
+
+\section{Sibling statements in the posing paper}
+\begin{proposition}\label{pentagon}
+The pentagon counterexamples of \"{O}zdemir~\cite[Sections 2--3]{Ozdemir}
+refute Conjecture 1.2, the conjectured bound (3)
+in Remark 1, and Corollary 2.19 of~\cite[pp.~4552, 4562]{LiGuo}.
+The disconnected graph
+$C_5\sqcup K_1$ refutes the literal graph-level exclusion in Conjecture 1.1.
+\end{proposition}
+\begin{proof}
+The Laplacian spectrum of $C_5$ is
+$0,(5-\sqrt5)/2,(5-\sqrt5)/2,(5+\sqrt5)/2,(5+\sqrt5)/2$.
+For example, a nontrivial fifth root $\zeta$ gives
+$t=\zeta+\zeta^{-1}$ satisfying $t^2+t-1=0$, which proves these
+values using $L=2I-A$. Since $B(C_5)=5$, the $k=2$ assertion of
+Conjecture 1.2 would give
+\[
+ 5+\sqrt5\leq4+\sqrt{10}.
+\]
+Corollary 2.19 has the same right-hand side on this $2$-regular graph.
+In fact $1+\sqrt5>\sqrt{10}$: both sides are positive and their
+squared difference is $2\sqrt5-4>0$.
+Adding an isolated vertex leaves $B$ and $\TL$ unchanged. Moreover,
+$\TL(C_5)=2((1+\sqrt5)/2)^2=3+\sqrt5>5$.
+The six-vertex graph $C_5\sqcup K_1$ is not itself any cycle
+$C_{4k+1}$, so it obeys the printed exclusion but violates the inequality.
+An exclusion applying to connected components, rather than just to
+the whole graph, removes this particular obstruction.
+\end{proof}
+
+\begin{corollary}[Corrected component reduction]\label{components}
+If $T_M(C)\leq B(C)$ for every component $C$ of $G$ containing an edge,
+then $T_M(G)\leq B(G)$, for $M=L$ or $Q$.
+Consequently, the connected Laplacian conjecture outside the cycles
+$C_{4j+1}$ implies its version excluding such components.
+\end{corollary}
+\begin{proof}
+As in \"{O}zdemir's corrected Lemma 2.1~\cite[Section 3]{Ozdemir}, sum the
+component inequalities and use
+$1-1/\Delta(C)\leq1-1/\Delta(G)$ and
+$\sum_{v\in C}d_v(d_v-1)\geq0$. Isolated vertices contribute zero,
+so their maximum degree never occurs in a denominator.
+\end{proof}
+
+\begin{corollary}[The regular-graph exception]\label{regular}
+For every $d$-regular graph of order $n$ with $d\geq1$ and $G\ne C_5$,
+\[
+ \mu_1+\mu_2\leq4+(d-1)\sqrt{2n}.
+\]
+Thus $C_5$ is the unique exception to this positive-degree version of
+Li--Guo Corollary 2.19. For $n\geq8$, its right side is strictly less
+than $nd/2+3$, as asserted in their Remark 3.
+\end{corollary}
+\begin{proof}
+For $d\geq3$, apply Corollary~\ref{sums} with $k=2$ and
+$B=n(d-1)^2$. For $d=1$, every eigenvalue is at most $2$.
+For $d=2$, the graph is a union of cycles, with every eigenvalue at
+most $4$; if $n\geq8$, the proposed right side is at least $8$.
+For $n=3,4$, the top-two sums are $6$ and $6$, respectively.
+For $C_6$, the sum is $7<4+\sqrt{12}$, and for $2C_3$ it is $6$.
+For $C_7$, the sum is $4+4\cos(\pi/7)<4+\sqrt{14}$:
+$\pi/7>\pi/8$ implies $16\cos^2(\pi/7)<8+4\sqrt2<14$.
+The other order-seven case is $C_3\sqcup C_4$, with sum $7$.
+Order five gives exactly the exception in Proposition~\ref{pentagon}.
+Finally, for $n\geq8$,
+\[
+ \frac{nd}{2}+3-\bigl(4+(d-1)\sqrt{2n}\bigr)
+ =d\left(\frac n2-\sqrt{2n}\right)+\sqrt{2n}-1
+ \geq\frac n2-1>0.
+\]
+\end{proof}
+If degree-zero regular graphs are included, the printed Corollary 2.19
+also fails on $nK_1$ for $n\geq9$: its left side is zero and its right
+side is $4-\sqrt{2n}<0$. The positive-degree qualification is therefore
+necessary in addition to the $C_5$ exception.
+
+\begin{corollary}[Bipartite transfer]\label{bipartite}
+If $G$ is bipartite, then $Q$ and $L$ have the same spectrum, so
+$\TQ(G)=\TL(G)$. Thus every established Laplacian case in the posing
+paper transfers to its signless version on bipartite graphs.
+\end{corollary}
+\begin{proof}
+Put $+1$ on one part and $-1$ on the other in a
+diagonal matrix $U$. Then $UDU=D$ and $UAU=-A$, so $UQU=L$.
+This is the similarity in~\cite[Remark 4]{LiGuo} and
+\cite[Proposition 1.3.10]{BH}.
+\end{proof}
+The triangle also explains a limitation of the line-graph argument
+in the proof of~\cite[Theorem 2.12]{LiGuo}: its asserted identity
+$\omega(\mathcal L(G))=\Delta(G)$ fails for $C_3$, whose line graph
+has clique number $3$ but whose maximum degree is $2$.
+This concerns that intermediate identity, not the theorem's
+stated upper bound for $\mu_1$.
+
+\begin{center}
+\small
+\begin{tabular}{@{}p{.30\linewidth}p{.64\linewidth}@{}}
+\toprule
+Source item in~\cite{LiGuo}&Coverage here\\\midrule
+Conjecture 2.22, p.~4564&Refuted-and-corrected: Proposition~\ref{triangle}, Corollary~\ref{sparse}, Theorem~\ref{mindeg}, and Corollary~\ref{certificate}.\\
+Conjecture 1.1, p.~4552&Reproved; prior proof \"{O}zdemir, 2026~\cite[Section 3]{Ozdemir}: disconnected counterexamples. Corrected classes proved in Corollaries~\ref{sparse} and \ref{certificate}. Connected mixed-degree cases not covered in general.\\
+Conjecture 1.2; Remark 1(3), p.~4552&Reproved; prior proof \"{O}zdemir, 2026~\cite[Section 2]{Ozdemir}: $C_5$ refutation. Corrected degree class proved in Corollary~\ref{sums}.\\
+Remark 1(1)--(2), p.~4552&Not covered: other top-two upper bounds and their noncomparability.\\
+Lemma 2.1, pp.~4552--4553&Reproved; prior proof \"{O}zdemir, 2026~\cite[Section 3]{Ozdemir} (refutation and corrected lemma). Component hypotheses and isolated vertices treated in Corollary~\ref{components}.\\
+Theorem 2.13, pp.~4555--4556&Reproved; prior proof Li--Guo, 2025~\cite{LiGuo}: star/path equalities. Path equality also proved in Corollary~\ref{sparse}; star signless case follows from Corollary~\ref{bipartite}.\\
+Theorem 2.14; Remark 2, pp.~4556--4558&Reproved; prior proof Li--Guo, 2025~\cite{LiGuo}: Laplacian cycle classification. Exact values proved in Theorem~\ref{cycles}.\\
+Theorems 2.15 and 2.18, pp.~4558, 4561&Reproved and extended; prior proof Li--Guo, 2025~\cite{LiGuo}. Corollary~\ref{sums} bounds the full truncated sum and any subset of shifted squares when the minimum degree is at least $3$.\\
+Corollary 2.19; Remark 3, p.~4562&$C_5$ exception: prior proof \"{O}zdemir, 2026~\cite{Ozdemir}. Proved: complete positive-degree regular classification and comparison in Corollary~\ref{regular}.\\
+Remark 4, p.~4564&Proved: diagonal conjugation in Corollary~\ref{bipartite}.\\
+Lemmas 2.2--2.11; Theorem 2.12; Theorems 2.16--2.17; Lemma 2.20; Theorem 2.21&Not covered beyond the cited trace identity and path/cycle spectra; line-graph proof identity qualified above.\\
+\bottomrule
+\end{tabular}
+\end{center}
+
+\section{Declaration and finite-calculation coverage}
+The pinned Lean source
+\href{https://github.com/the-omega-institute/trureturing/blob/b95cdbb8cccca425964251ba38cc0b0e517e478a/D5/S3/Combinatorics/Graph/SignlessLaplacian/LiGuoDegreeSequenceRefutation.lean}{\texttt{LiGuoDegreeSequenceRefutation.lean}}
+defines \texttt{TQ}, \texttt{R} and \texttt{claim}; the declaration
+\texttt{LiGuoDegreeSequenceRefutation.result} proves
+\texttt{not claim}, using the triangle values $4$ and $3$.
+Its matrix and multiplicity-preserving spectrum definitions are in the pinned
+\href{https://github.com/the-omega-institute/trureturing/blob/b95cdbb8cccca425964251ba38cc0b0e517e478a/D5/S3/Combinatorics/Graph/SubgroupGenerating/CyclicExtensionRefutation.lean}{\texttt{CyclicExtensionRefutation.lean}}:
+\texttt{sourceMatrix} selects $D+A$, and \texttt{graphSpectrum}
+lists its real eigenvalues with multiplicity.
+Proposition~\ref{triangle} is the mathematical content of the refutation.
+The cycle and sparse-component formulas, degree-defect certificate,
+minimum-degree bound and equality classification, regular-graph
+exception classification, and other corollaries have written proofs above.
+The accompanying \texttt{verify.py} checks the triangle and pentagon
+characteristic polynomials exactly, checks the trace comparison on all
+labeled graphs with at most six vertices and minimum degree at least $3$,
+and checks the degree-defect identity on every nonempty labeled graph
+through six vertices. It compares the cycle and path formulas and
+regular cycle-union bounds through order $200$ using floating-point
+arithmetic; the precise finite ranges are in \texttt{checks.json}.
+
+\begin{thebibliography}{9}
+\bibitem{LiGuo}
+W.-J. Li and J.-M. Guo,
+\emph{A new conjecture on Laplacian eigenvalues and degree sequence of a graph},
+Filomat \textbf{39}:13 (2025), 4551--4564.
+\href{https://doi.org/10.2298/FIL2513551L}{doi:10.2298/FIL2513551L}.
+\bibitem{Ozdemir}
+K.~\"{O}zdemir,
+\emph{Remarks on two conjectures of Li and Guo on Laplacian eigenvalues
+and degree sequences}, October 26, 2026, Sections 2--3.
+\href{https://doi.org/10.5281/zenodo.23669771}{doi:10.5281/zenodo.23669771}.
+\bibitem{BH}
+A.~E. Brouwer and W.~H. Haemers,
+\emph{Spectra of Graphs}, Universitext, Springer, 2012,
+Sections 1.3--1.4.
+\href{https://doi.org/10.1007/978-1-4614-1939-6}{doi:10.1007/978-1-4614-1939-6}.
+\end{thebibliography}
+\end{document}

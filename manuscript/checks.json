@@ -1,0 +1,163 @@
+{
+  "complete_four": {
+    "degree_bound": 16,
+    "signless_characteristic_polynomial_ascending": [
+      48,
+      -80,
+      48,
+      -12,
+      1
+    ],
+    "truncated_sum": 16
+  },
+  "coverage": {
+    "exact": "Integer characteristic polynomials, rational degree and trace comparisons, and radical sign reduction.",
+    "floating_point": "Cycle and path trigonometric sums and regular cycle-union comparisons for the stated finite ranges.",
+    "written_proofs": "All-orders cycle and component formulas, degree-defect certificate, minimum-degree bound, equality classification, regular-graph exception classification, and consequences."
+  },
+  "cycle_formula_comparisons": {
+    "absolute_tolerance": 1e-10,
+    "arithmetic": "binary64",
+    "maximum_absolute_error": 4.107825191113079e-14,
+    "orders": [
+      3,
+      200
+    ]
+  },
+  "degree_defect_certificate": {
+    "arithmetic": "exact rational",
+    "nonempty_labeled_graphs": 33861,
+    "orders": [
+      1,
+      6
+    ],
+    "pendant_K4_degree_defect": "1/2"
+  },
+  "induced_path": {
+    "determinant_of_adjacency_plus_identity": -1
+  },
+  "minimum_degree_three_trace_checks": {
+    "eligible_by_order": {
+      "1": 0,
+      "2": 0,
+      "3": 0,
+      "4": 1,
+      "5": 26,
+      "6": 1858
+    },
+    "eligible_total": 1885,
+    "orders": [
+      1,
+      6
+    ]
+  },
+  "pentagon": {
+    "conjectured_bound": "4+sqrt(10)",
+    "degree_bound": 5,
+    "laplacian_characteristic_polynomial_ascending": [
+      0,
+      25,
+      -50,
+      35,
+      -10,
+      1
+    ],
+    "strict_inequality_reduction": "sqrt(5)>2, equivalent to 5>4",
+    "top_two_sum": "5+sqrt(5)",
+    "truncated_laplacian_sum": "3+sqrt(5)"
+  },
+  "regular_graph_exception": {
+    "absolute_tolerance": 1e-10,
+    "arithmetic": "binary64",
+    "cycle_orders": [
+      3,
+      200
+    ],
+    "cycle_union_orders": [
+      3,
+      20
+    ],
+    "cycle_unions_checked": 241,
+    "exception_orders": [
+      5
+    ],
+    "order_seven_exact_reduction": "8+4*sqrt(2)<14 follows from 8<9",
+    "single_cycles_checked": 198
+  },
+  "schema_version": 1,
+  "sparse_component_formulas": {
+    "absolute_tolerance": 1e-10,
+    "arithmetic": "binary64",
+    "cycle_union_examples": [
+      {
+        "cycle_orders": [
+          3
+        ],
+        "signless_minus_bound": 0.9999999999999996
+      },
+      {
+        "cycle_orders": [
+          5
+        ],
+        "signless_minus_bound": -0.23606797749978958
+      },
+      {
+        "cycle_orders": [
+          7
+        ],
+        "signless_minus_bound": 0.10991626417474243
+      },
+      {
+        "cycle_orders": [
+          3,
+          5
+        ],
+        "signless_minus_bound": 0.76393202250021
+      },
+      {
+        "cycle_orders": [
+          5,
+          7
+        ],
+        "signless_minus_bound": -0.12615171332504715
+      },
+      {
+        "cycle_orders": [
+          3,
+          3
+        ],
+        "signless_minus_bound": 1.9999999999999991
+      },
+      {
+        "cycle_orders": [
+          5,
+          5
+        ],
+        "signless_minus_bound": -0.47213595499957917
+      },
+      {
+        "cycle_orders": [
+          4,
+          6,
+          7
+        ],
+        "signless_minus_bound": 0.10991626417474243
+      }
+    ],
+    "path_maximum_absolute_error": 2.842170943040401e-14,
+    "path_orders": [
+      2,
+      200
+    ]
+  },
+  "triangle": {
+    "characteristic_polynomial_ascending": [
+      -4,
+      9,
+      -6,
+      1
+    ],
+    "degree_bound": 3,
+    "truncated_sum": 4
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "id": "li-guo-signless-laplacian",
+  "revision": 3,
+  "problem_ids": [
+    "li-guo-signless-laplacian"
+  ],
+  "topic": "Li–Guo Conjecture 2.22, Filomat 39:13 (2025), p. 4564",
+  "title": "Li–Guo Conjecture 2.22 (Filomat 39:13, p. 4564): cycle defects and degree bounds",
+  "creators": [
+    {
+      "name": "Ma, Haobo",
+      "affiliation": "ChronoAI Pte Ltd, Singapore"
+    },
+    {
+      "name": "Zhang, Wenlin",
+      "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore"
+    }
+  ],
+  "abstract": "Li–Guo Conjecture 2.22, Filomat 39:13 (2025), p. 4564, fails on precisely the cycles of length 3 modulo 4. Exact component formulas classify both truncated spectral inequalities for every graph of maximum degree two. A degree-defect trace certificate proves both inequalities when every nonisolated vertex has degree at least three, with signless equality exactly for disjoint unions of K4 and isolated vertices. The pentagon counterexamples to sibling statements are credited to Özdemir (October 26, 2026); among positive-degree regular graphs, C5 is the unique exception to the top-two Laplacian bound.",
+  "summary": "Triangle refutation, exact sparse-component classification, a degree-defect certificate and sharp equality case, and the unique regular-graph exception to Corollary 2.19, with attribution of the prior pentagon counterexamples.",
+  "license": "cc-by-4.0",
+  "evidence_url": "https://github.com/the-omega-institute/trureturing/blob/b95cdbb8cccca425964251ba38cc0b0e517e478a/D5/S3/Combinatorics/Graph/SignlessLaplacian/LiGuoDegreeSequenceRefutation.lean"
+}
